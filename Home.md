@@ -1,4 +1,4 @@
-# Expose:
+# Expose
 ## Nutzungsproblem
 
 Der Kauf von Medikamenten gestaltet sich nicht für jeden einfach. Der Nutzer muss sich zuerst entscheiden welches Medikament er braucht. Dabei gilt es darauf zu achten von welchem Anbieter (preislich) das Medikament ist, welche Inhaltsstoffe (bei Allergien relevant) das Medikament hat und ob es rezeptpflichtig ist oder nicht. Des Weiteren lagert nicht jede Apotheke die gleichen Medikamente und falls der Konsument auf das Medikament angewiesen ist, kann er/sie nicht auf eine Lieferung warten. Außerdem spielt die Mobilität eine wichtige Rolle: Ist der Konsument eventuell nicht in der Lage das Medikament abzuholen oder die nächste Apotheke ist einige Kilometer entfernt. Es gibt bereits Ansätze z.B. den Apothekenfinder, der wie der Name schon vorgibt Apotheken in der Nähe findet oder ein online Lieferservice, der verschiedene Medikamente anbietet und diese liefert. 
