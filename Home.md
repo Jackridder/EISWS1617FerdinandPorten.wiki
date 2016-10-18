@@ -60,7 +60,6 @@ Recherche:
 			— Notdienste (aber immer)
 			— Routenfunktion
 			— Ermöglicht Suche nach Apotheken
-
 		— ApothekenApp
 			— Zeigt Apotheken in der Nähe an
 			— Zeigt oft Öffnungszeiten an
