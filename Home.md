@@ -54,12 +54,14 @@ Anwendungsfunktionen:	— Suchen (nach Medikamenten, Symptomen, Krankheiten…)
 				— Öffnungszeiten können per Hand eingetragen werden (falls welche 				     Fehlen)
 
 Recherche:	
+
                         — Apothekenfinder
 			— Zeigt Apotheken in der Nähe an
 			— Keine Öffnungszeiten (laut Kommentaren)
 			— Notdienste (aber immer)
 			— Routenfunktion
 			— Ermöglicht Suche nach Apotheken
+
 		— ApothekenApp
 			— Zeigt Apotheken in der Nähe an
 			— Zeigt oft Öffnungszeiten an
