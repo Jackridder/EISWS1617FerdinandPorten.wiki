@@ -53,7 +53,8 @@ Anwendungsfunktionen:	— Suchen (nach Medikamenten, Symptomen, Krankheiten…)
 				— Wo sind welche Medikamente verfügbar?
 				— Öffnungszeiten können per Hand eingetragen werden (falls welche 				     Fehlen)
 
-Recherche:	— Apothekenfinder
+Recherche:	
+                        — Apothekenfinder
 			— Zeigt Apotheken in der Nähe an
 			— Keine Öffnungszeiten (laut Kommentaren)
 			— Notdienste (aber immer)
