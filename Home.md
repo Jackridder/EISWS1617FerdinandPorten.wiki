@@ -12,6 +12,9 @@ welche Allergien vorliegen, um einen genauen Zuschnitt für die richtigen Medika
 die Möglichkeit der Lieferung z.B. bei eingeschränkter Mobilität
 eine langfristige Einnahme der Medikamente, damit der Nutzer diese z.B. wöchentlich in einer Apotheke abholen kann oder geliefert bekommt
 welcher Zyklus ist bei der Einnahme gefordert (z.B. 3 Mal täglich)
+welche Apotheke das Medikament vorrätig hat
+wo sich der Benutzer aktuell befindet
+
 
 Zusätzlich soll dem Nutzer bei einmaligen Nutzungen angezeigt werden, wo das ausgewählte Medikament aktuell vorrätig ist. Außerdem kann der Nutzer durch ein Bewertungssystem feststellen, wie erfolgreich das Medikament wirkt. 
 
