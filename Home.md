@@ -17,10 +17,9 @@ Zusätzlich soll dem Nutzer bei einmaligen Nutzungen angezeigt werden, wo das au
 
 ##Verteilte Anwendungslogik
 
-Fordert der Nutzer eine Verfügbarkeitsliste mit Apotheken in der Nähe, die das Medikament vorrätig haben an, wird ihm diese Liste durch den Server erstellt und dann auf dem Endgerät dargestellt. Außerdem wird je nach Zuverlässigkeit des Nutzers das Medikament aus der Verfügbarkeitsliste genommen bevor der Nutzer das Medikament abgeholt oder geliefert bekommt. Der Server ist für die Datenhaltung und die Speicherung der vom Nutzer gegebenen Daten zuständig. Gibt der Nutzer z.B. eine Allergie an, so werden ihm nur Medikamente vom Server vermittelt, die keine Inhaltsstoffe enthalten, gegen die der Nutzer allergisch ist.
-Der Client übermittelt die wichtigsten Daten an den Server und sendet an diesen ebenfalls Anfragen, falls der Nutzer Informationen anfordert. Diese Verfahren gewährleisten die verteilte Logik.
-
-
+Unser System besteht aus mehreren Komponenten, wobei die 3 wichtigsten folgende sind:
+Der Client des Benutzers soll sämtliche Informationen verwalten und verwaltet bei der Suche (und mehr) die manuell hinzugefügten Informationen (wie z.B. bei einer Unverträglichkeit von bestimmten Medikamenten). Der Server verwaltet die Anfragen von dem Client und prüft z.B. den aktuellen Bestand aller Apotheken im eingegrenzten Umkreis. Ist das Medikament bei einer Apotheke verfügbar, dann wird diese in die „Ausgabeliste“ geschrieben und am Ende über Google Maps oder einem ähnlichen Kartendienst ausgegeben. So dass der Benutzer nur Apotheken mit dem Medikament angezeigt bekommt. Außerdem wird durch den Server eine Art „Prioritätsstufe“ ermittelt, womit nach verschiedenen gegebenen Kriterien Apotheken priorisiert werden (Preis, Entfernung (Tracking-Daten), Bestand) kann. Zudem kümmert der Server sich um eine persistente Datenhaltung.
+Neben der eigentlichen Client-Funktionalität gibt es noch eine Art „Verwandtschaftsmodus“, womit z.B. Eltern den Kindern/Großeltern einen Medikamenten Reminder einstellen können oder verschiedene Medikamente regelmäßig liefern lassen können. Durch eine persistente Synchronisation wird gewährleistet, dass sämtliche „Accountverwalter“ immer auf dem aktuellen Stand sind.
 
 ##Wirtschaftliche und gesellschaftliche Aspekte
 
